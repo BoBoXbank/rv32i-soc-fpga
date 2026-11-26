@@ -1,0 +1,36 @@
+# Quartus build output
+output_files/
+db/
+incremental_db/
+greybox_tmp/
+simulation/
+*.qws
+*.bak
+*.rpt
+*.summary
+!docs/*.summary.txt
+*.sof
+*.pof
+*.jdi
+*.done
+*.smsg
+*.pin
+
+# ModelSim / Icarus
+sim/work/
+work/
+transcript
+*.wlf
+*.vcd
+*.vvp
+
+# RISC-V firmware build (main.hex at the project root is kept on purpose)
+sw/*.elf
+sw/*.bin
+sw/*.lst
+sw/main.hex
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
